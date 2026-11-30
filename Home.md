@@ -1,6 +1,6 @@
 # Business & Investment Intelligence — Wiki
 
-> **Current release: v1.1.3** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.1.3](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.1.3)
+> **Current release: v1.1.4** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.1.4](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.1.4)
 >
 > The working documentation lives in the repository. This wiki is a short index.
 
@@ -19,7 +19,7 @@
 | [CITATION.cff](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CITATION.cff) · [llms.txt](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/llms.txt) | Citation metadata and machine-reading navigation |
 | [examples/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/examples) | Sample company, report/chart JSON, generated DOCX and charts |
 | [EVALUATION.md](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/EVALUATION.md) | Ten agent tasks and an author-performed tooling smoke test |
-| [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) | Version history from 0.1.0 to 1.1.3 |
+| [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) | Version history from 0.1.0 to 1.1.4 |
 | [LICENSE](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/LICENSE) | MIT License |
 
 ## Why this project exists
@@ -42,7 +42,7 @@ The [AI-Native Business Casebook](https://github.com/AlfredQianQian/ai-native-bu
 
 ## Documentation site status
 
-GitHub Pages is enabled from `main/docs` and the sitemap is generated. Domain-root `robots.txt` remains pending because the User Site repository does not exist. See [crawler-access.md](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/docs/crawler-access.md) for deployed and proposed settings.
+GitHub Pages is enabled from `main/docs` and the sitemap is generated. Domain-root `robots.txt` is deployed at <https://alfredqianqian.github.io/robots.txt>. See [crawler-access.md](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/docs/crawler-access.md) for deployed and proposed settings.
 
 ## Installation
 
