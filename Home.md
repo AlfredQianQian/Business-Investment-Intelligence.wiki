@@ -1,6 +1,6 @@
 # Business & Investment Intelligence — Wiki
 
-> **Current release: v1.1.7** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.1.7](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.1.7)
+> **Current release: v1.1.7** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.1.7](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.1.7) · DOI [10.5281/zenodo.24681412](https://doi.org/10.5281/zenodo.24681412)
 >
 > The working documentation lives in the repository. This wiki is a short index.
 
