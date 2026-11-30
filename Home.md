@@ -1,6 +1,6 @@
 # Business & Investment Intelligence — Wiki
 
-> **Current release: v1.1.4** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.1.4](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.1.4)
+> **Current release: v1.1.6** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.1.6](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.1.6)
 >
 > The working documentation lives in the repository. This wiki is a short index.
 
@@ -16,10 +16,12 @@
 | [case-studies/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/case-studies/01-public-company-qoe) | Public-information QoE screens for SAP, Lemonade and Vipshop |
 | [benchmarks/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/benchmarks) | Benchmark design and rubric; no results have been run |
 | [tests/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/tests) | Calculation tests that check the three case outputs |
+| [external-review/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/external-review) | External case review brief and form; no review recorded yet |
+| [B05/B06 pilot](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/benchmarks/pilot-b05-b06) | First controlled pilot protocol; no results recorded |
 | [CITATION.cff](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CITATION.cff) · [llms.txt](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/llms.txt) | Citation metadata and machine-reading navigation |
 | [examples/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/examples) | Sample company, report/chart JSON, generated DOCX and charts |
 | [EVALUATION.md](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/EVALUATION.md) | Ten agent tasks and an author-performed tooling smoke test |
-| [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) | Version history from 0.1.0 to 1.1.4 |
+| [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) | Version history from 0.1.0 to 1.1.6 |
 | [LICENSE](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/LICENSE) | MIT License |
 
 ## Why this project exists
