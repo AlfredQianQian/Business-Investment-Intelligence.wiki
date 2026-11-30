@@ -1,6 +1,8 @@
 # Business & Investment Intelligence — Wiki
 
-> **Current release: v1.0.0** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.0.0](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.0.0)
+> **Current release: v1.0.1** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.0.1](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.0.1)
+>
+> **Citable knowledge base (in build-out):** [`docs/`](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/docs) methodology pages, [`CITATION.cff`](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CITATION.cff), and [`llms.txt`](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/llms.txt) are now in the repository.
 
 This wiki is a short index for the project. The working documentation lives in the repository; this page explains where to start and why the project exists.
 
@@ -10,7 +12,9 @@ This wiki is a short index for the project. The working documentation lives in t
 |---|---|
 | [README](https://github.com/AlfredQianQian/Business-Investment-Intelligence#readme) | Positioning, capability boundary, installation, quick start, reproducible demo |
 | [SKILL.md](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/SKILL.md) | Agent entry point: depth routing, six-stage workflow, evidence standard |
-| [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) | Version history from 0.1.0 to 1.0.0 |
+| [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) | Version history from 0.1.0 to 1.0.1 |
+| [docs/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/docs) | Published methodology pages: definitions, reasoning, worked examples, limitations |
+| [CITATION.cff](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CITATION.cff) · [llms.txt](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/llms.txt) | Citation metadata and a low-cost machine-reading entry point |
 | [examples/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/examples) | Sample company, report/chart JSON, generated DOCX and charts, investment memo |
 | [EVALUATION.md](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/EVALUATION.md) | Ten agent evaluation tasks and a recorded tooling smoke test |
 | [LICENSE](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/LICENSE) | MIT License |
