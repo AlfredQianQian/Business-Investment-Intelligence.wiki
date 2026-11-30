@@ -1,43 +1,51 @@
 # Business & Investment Intelligence — Wiki
 
-> **Current release: v1.0.1** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.0.1](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.0.1)
+> **Current release: v1.1.1** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.1.1](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.1.1)
 >
-> **Citable knowledge base (in build-out):** [`docs/`](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/docs) methodology pages, [`CITATION.cff`](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CITATION.cff), and [`llms.txt`](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/llms.txt) are now in the repository.
-
-This wiki is a short index for the project. The working documentation lives in the repository; this page explains where to start and why the project exists.
+> The working documentation lives in the repository. This wiki is a short index.
 
 ## Start here
 
 | Document | What it covers |
 |---|---|
-| [README](https://github.com/AlfredQianQian/Business-Investment-Intelligence#readme) | Positioning, capability boundary, installation, quick start, reproducible demo |
+| [README](https://github.com/AlfredQianQian/Business-Investment-Intelligence#readme) | Positioning, scope boundary, installation, quick start, citation |
 | [SKILL.md](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/SKILL.md) | Agent entry point: depth routing, six-stage workflow, evidence standard |
-| [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) | Version history from 0.1.0 to 1.0.1 |
-| [docs/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/docs) | Published methodology pages: definitions, reasoning, worked examples, limitations |
-| [CITATION.cff](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CITATION.cff) · [llms.txt](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/llms.txt) | Citation metadata and a low-cost machine-reading entry point |
-| [examples/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/examples) | Sample company, report/chart JSON, generated DOCX and charts, investment memo |
-| [EVALUATION.md](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/EVALUATION.md) | Ten agent evaluation tasks and a recorded tooling smoke test |
+| [docs/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/docs) | Ten core methodology pages plus the Evidence Standard and crawler-access guidance |
+| [Evidence Standard](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/docs/evidence-standard.md) | Value Type, Statement Class, Unknowns, and date semantics |
+| [case-studies/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/case-studies/01-public-company-qoe) | Public-information QoE screens for SAP, Lemonade and Vipshop |
+| [benchmarks/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/benchmarks) | Benchmark design and rubric; no results have been run |
+| [tests/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/tests) | Calculation tests that check the three case outputs |
+| [CITATION.cff](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CITATION.cff) · [llms.txt](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/llms.txt) | Citation metadata and machine-reading navigation |
+| [examples/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/examples) | Sample company, report/chart JSON, generated DOCX and charts |
+| [EVALUATION.md](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/EVALUATION.md) | Ten agent tasks and an author-performed tooling smoke test |
+| [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) | Version history from 0.1.0 to 1.1.1 |
 | [LICENSE](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/LICENSE) | MIT License |
 
 ## Why this project exists
 
-Most AI "financial analysis" prompts produce generic SWOT analyses or ratio summaries. This skill connects **industry dynamics, business fundamentals, financial evidence and investment decisions** — and requires every material conclusion to be traceable to evidence, analysis, and its effect on value.
+Most AI "financial analysis" prompts produce generic SWOT analyses or ratio summaries. This skill connects industry dynamics, business fundamentals, financial evidence, and investment decisions. Every material conclusion must be traceable to evidence, reasoning, and its effect on value.
 
 ## Core method
 
-- **Four intelligence dimensions** — Industry / Business Model / Financial / Investment.
-- **Depth-based routing** — Light / Medium / Full / Targeted; run only the modules the task needs.
-- **Six-part evidence standard** — Finding / Evidence / Analysis / Risk Level / Financial Impact / Recommendation.
-- **Industry adaptation** — SaaS, manufacturing, pharma, platforms, insurance brokerage, and asset-heavy businesses; thresholds are screening indicators, not universal standards.
-- **Non-circular valuation** — estimate WACC, terminal growth and cash flows independently; never reverse-solve parameters to match a pre-set EV.
+- Four intelligence dimensions: Industry / Business Model / Financial / Investment.
+- Depth-based routing: Light / Medium / Full / Targeted.
+- Six-part output standard: Finding / Evidence / Analysis / Risk Level / Financial Impact / Recommendation.
+- Industry adaptation for SaaS, manufacturing, pharma, platforms, insurance brokerage, and asset-heavy businesses.
+- Non-circular valuation: estimate WACC, terminal growth, and cash flows independently.
 
-## Scope boundary
+## Scope split
 
-A methodology-driven Agent Skill plus two local generators (JSON → DOCX report, JSON → PNG charts). Not automated data collection, financial modelling, or valuation software. For research and internal decision-making only — **not investment, legal, or audit advice**.
+This skill analyses established businesses, listed companies, and investment or M&A targets. The three public case studies use SEC filings and cover SAP SE, Lemonade, Inc. and Vipshop Holdings Limited.
+
+The [AI-Native Business Casebook](https://github.com/AlfredQianQian/ai-native-business-casebook) is a separate project for AI-native startups, one-person companies, and small-team ventures. It is not an application example repository for this skill and not a database beneath it. Both projects share the Evidence Standard and study different company populations.
+
+## Documentation site status
+
+GitHub Pages is not enabled. [`docs/_config.yml`](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/docs/_config.yml) is ready, but sitemap and domain-root `robots.txt` are pending deployment. See [crawler-access.md](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/docs/crawler-access.md) for the proposed configuration.
 
 ## Installation
 
-Install via Skills CLI or manual clone — see the [README](https://github.com/AlfredQianQian/Business-Investment-Intelligence#installation). Only the Claude Code installation has been tested; for other agents, load `SKILL.md` explicitly.
+Install via Skills CLI or manual clone. See the [README](https://github.com/AlfredQianQian/Business-Investment-Intelligence#installation). Claude Code installation has been tested; for other agents, load `SKILL.md` explicitly.
 
 ---
 
