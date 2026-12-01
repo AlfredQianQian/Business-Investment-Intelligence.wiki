@@ -1,6 +1,6 @@
 # Business & Investment Intelligence — Wiki
 
-> **Current release: v1.1.7** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.1.7](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.1.7) · DOI [10.5281/zenodo.24681412](https://doi.org/10.5281/zenodo.24681412)
+> **Current release: v1.1.8** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.1.8](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.1.8). v1.1.7 DOI [10.5281/zenodo.24681412](https://doi.org/10.5281/zenodo.24681412); v1.1.8 DOI pending.
 >
 > The working documentation lives in the repository. This wiki is a short index.
 
@@ -18,10 +18,11 @@
 | [tests/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/tests) | Calculation tests that check the three case outputs |
 | [external-review/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/external-review) | External case review brief and form; no review recorded yet |
 | [B05/B06 pilot](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/benchmarks/pilot-b05-b06) | First controlled pilot protocol; no results recorded |
+| [Chart-generation troubleshooting](https://github.com/AlfredQianQian/Business-Investment-Intelligence#chart-generation-troubleshooting) | GPT/ChatGPT boundary, preflight command, and common chart failures |
 | [CITATION.cff](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CITATION.cff) · [llms.txt](https://alfredqianqian.github.io/Business-Investment-Intelligence/llms.txt) | Citation metadata and machine-reading navigation |
 | [examples/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/examples) | Sample company, report/chart JSON, generated DOCX and charts |
 | [EVALUATION.md](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/EVALUATION.md) | Ten agent tasks and an author-performed tooling smoke test |
-| [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) | Version history from 0.1.0 to 1.1.7 |
+| [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) | Version history from 0.1.0 to 1.1.8 |
 | [LICENSE](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/LICENSE) | MIT License |
 
 ## Why this project exists
