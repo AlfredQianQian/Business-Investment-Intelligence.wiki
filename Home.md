@@ -1,6 +1,6 @@
 # Business & Investment Intelligence — Wiki
 
-> **Current release: v1.1.8** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.1.8](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.1.8). DOI [10.5281/zenodo.24707188](https://doi.org/10.5281/zenodo.24707188)
+> **Current release: v1.1.9** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.1.9](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.1.9). DOI [10.5281/zenodo.24739474](https://doi.org/10.5281/zenodo.24739474). The v1.1.8 archive remains at [10.5281/zenodo.24707188](https://doi.org/10.5281/zenodo.24707188).
 >
 > The working documentation lives in the repository. This wiki is a short index.
 
@@ -16,13 +16,13 @@
 | [case-studies/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/case-studies/01-public-company-qoe) | Public-information QoE screens for SAP, Lemonade and Vipshop |
 | [benchmarks/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/benchmarks) | Benchmark design and rubric; no results have been run |
 | [tests/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/tests) | Calculation tests that check the three case outputs |
-| [external-review/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/external-review) | External case review brief and form; no review recorded yet |
-| [B05/B06 pilot](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/benchmarks/pilot-b05-b06) | First controlled pilot protocol; no results recorded |
+| [external-review/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/external-review) | External case review brief and form; no reviewer response recorded yet. Also holds `feedback-log.md` (public professional comments) and `field-reports.md` (three full analyses independent users produced on Claude Code, Codex and Grok — usage artefacts, not a benchmark) |
+| [B05/B06 pilot](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/benchmarks/pilot-b05-b06) | First controlled pilot protocol with an optional B06-anchored hinted-valuation extension; no results recorded |
 | [Chart-generation troubleshooting](https://github.com/AlfredQianQian/Business-Investment-Intelligence#chart-generation-troubleshooting) | GPT/ChatGPT boundary, preflight command, and common chart failures |
 | [CITATION.cff](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CITATION.cff) · [llms.txt](https://alfredqianqian.github.io/Business-Investment-Intelligence/llms.txt) | Citation metadata and machine-reading navigation |
 | [examples/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/examples) | Sample company, report/chart JSON, generated DOCX and charts |
 | [EVALUATION.md](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/EVALUATION.md) | Ten agent tasks and an author-performed tooling smoke test |
-| [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) | Version history from 0.1.0 to 1.1.8 |
+| [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) | Version history from 0.1.0 to 1.1.9 |
 | [LICENSE](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/LICENSE) | MIT License |
 
 ## Why this project exists
@@ -34,6 +34,8 @@ Most AI "financial analysis" prompts produce generic SWOT analyses or ratio summ
 - Four intelligence dimensions: Industry / Business Model / Financial / Investment.
 - Depth-based routing: Light / Medium / Full / Targeted.
 - Six-part output standard: Finding / Evidence / Analysis / Risk Level / Financial Impact / Recommendation.
+- Depth completion check (v1.1.9): confirm every stage the chosen depth requires before finalising; a Full request answered with financial analysis alone is a routing failure.
+- Cell-level evidence typing (v1.1.9): Disclosed / Derived / Assumption labelled on every figure-bearing table cell and where a derived figure is introduced in prose.
 - Industry adaptation for SaaS, manufacturing, pharma, platforms, insurance brokerage, and asset-heavy businesses.
 - Non-circular valuation: estimate WACC, terminal growth, and cash flows independently.
 
@@ -41,11 +43,11 @@ Most AI "financial analysis" prompts produce generic SWOT analyses or ratio summ
 
 This skill analyses established businesses, listed companies, and investment or M&A targets. The three public case studies use SEC filings and cover SAP SE, Lemonade, Inc. and Vipshop Holdings Limited.
 
-The [AI-Native Business Casebook](https://github.com/AlfredQianQian/ai-native-business-casebook) is a separate project for AI-native startups, one-person companies, and small-team ventures. It is not an application example repository for this skill and not a database beneath it. Both projects share the Evidence Standard and study different company populations.
+The [AI-Native Business Casebook](https://github.com/AlfredQianQian/ai-native-business-casebook) is a separate empirical research project on AI products and businesses as carriers of AI capability: their organisational configurations, business models, and value-capture mechanisms. It is not an application example repository for this skill and not a database beneath it. Both projects share the Evidence Standard and study different research objects.
 
 ## Documentation site status
 
-GitHub Pages is enabled from `main/docs` and the sitemap is generated. Domain-root `robots.txt` is deployed at <https://alfredqianqian.github.io/robots.txt>. See [crawler-access.md](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/docs/crawler-access.md) for deployed and proposed settings.
+GitHub Pages is enabled from `main/docs` and the sitemap is generated. Domain-root `robots.txt` is deployed at <https://alfredqianqian.github.io/robots.txt>. See [crawler-access.md](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/docs/crawler-access.md) for the deployed policy.
 
 ## Installation
 
