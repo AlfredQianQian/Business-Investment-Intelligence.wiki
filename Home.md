@@ -55,4 +55,4 @@ Install via Skills CLI or manual clone. See the [README](https://github.com/Alfr
 
 ---
 
-Created by **QIAN QIAN (Alfred)** — [LinkedIn](https://www.linkedin.com/in/qqian/)
+Created by **QIAN QIAN (Alfred)** — [LinkedIn](https://www.linkedin.com/in/qian-qian-alfred/)
