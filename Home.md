@@ -1,6 +1,6 @@
 # Business & Investment Intelligence — Wiki
 
-> **Current release: v1.1.9** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.1.9](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.1.9). DOI [10.5281/zenodo.24739474](https://doi.org/10.5281/zenodo.24739474). The v1.1.8 archive remains at [10.5281/zenodo.24707188](https://doi.org/10.5281/zenodo.24707188).
+> **Current release: v1.2.0** — [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) · [Release v1.2.0](https://github.com/AlfredQianQian/Business-Investment-Intelligence/releases/tag/v1.2.0). Version DOI pending; cite the concept DOI [10.5281/zenodo.24681411](https://doi.org/10.5281/zenodo.24681411) until it is issued. The v1.1.9 archive remains at [10.5281/zenodo.24739474](https://doi.org/10.5281/zenodo.24739474).
 >
 > The working documentation lives in the repository. This wiki is a short index.
 
@@ -22,7 +22,7 @@
 | [CITATION.cff](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CITATION.cff) · [llms.txt](https://alfredqianqian.github.io/Business-Investment-Intelligence/llms.txt) | Citation metadata and machine-reading navigation |
 | [examples/](https://github.com/AlfredQianQian/Business-Investment-Intelligence/tree/main/examples) | Sample company, report/chart JSON, generated DOCX and charts |
 | [EVALUATION.md](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/EVALUATION.md) | Ten agent tasks and an author-performed tooling smoke test |
-| [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) | Version history from 0.1.0 to 1.1.9 |
+| [CHANGELOG](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/CHANGELOG.md) | Version history from 0.1.0 to 1.2.0 |
 | [LICENSE](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/LICENSE) | MIT License |
 
 ## Why this project exists
@@ -36,7 +36,9 @@ Most AI "financial analysis" prompts produce generic SWOT analyses or ratio summ
 - Six-part output standard: Finding / Evidence / Analysis / Risk Level / Financial Impact / Recommendation.
 - Depth completion check (v1.1.9): confirm every stage the chosen depth requires before finalising; a Full request answered with financial analysis alone is a routing failure.
 - Cell-level evidence typing (v1.1.9): Disclosed / Derived / Assumption labelled on every figure-bearing table cell and where a derived figure is introduced in prose.
-- Industry adaptation for SaaS, manufacturing, pharma, platforms, insurance brokerage, and asset-heavy businesses.
+- Chart language and no-script fallback (v1.2.0): chart legends follow the user's language; clients without local Python receive Markdown tables, Mermaid diagrams, and a paste-ready data block instead of an error.
+- Interim-to-annual red line (v1.2.0): DIO and DSO computed on half-year or quarterly data must state the day-count or TTM basis; FY and interim series are not plotted together without a window label.
+- Industry adaptation for SaaS, manufacturing, pharma, platforms, insurance brokerage, and asset-heavy businesses, plus brand retail and consumer / AI hardware (v1.2.0): SSSG, store productivity, inventory ageing, IP concentration; BOM margin, channel inventory, warranty rates.
 - Non-circular valuation: estimate WACC, terminal growth, and cash flows independently.
 
 ## Scope split
